@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SDLE Practice Simulation — Saudi Dental Licensure Exam Questions</title>
+<meta name="description" content="Practice for the Saudi Dental Licensure Examination (SDLE) with 1,200+ real-style recall questions, timed mock exams, instant explanations and performance analytics. Educational practice platform — not affiliated with SCFHS.">
+<meta name="keywords" content="SDLE, Saudi Dental Licensure Examination, SCFHS dental exam practice, dental board questions, prometric dental questions, dental licensing exam Saudi Arabia">
+<meta name="theme-color" content="#0b2545">
+<meta property="og:title" content="SDLE Practice Simulation">
+<meta property="og:description" content="1,200+ SDLE-style practice questions with a real computer-based testing experience.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SDLE Practice Simulation">
+<meta name="twitter:description" content="Practice exactly like a real licensing examination.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SDLE Practice">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"SDLE Practice Simulation","description":"Educational practice platform for the Saudi Dental Licensure Examination. Not affiliated with SCFHS."}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ TOP NAVIGATION ============ -->
+<header class="topnav" id="topnav">
+  <button class="nav-brand" onclick="go('home')" aria-label="Home">
+    <span class="brand-logo">🦷</span>
+    <span class="brand-text">SDLE<span> Practice</span></span>
+  </button>
+  <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+    <button onclick="go('home')" data-nav="home">Home</button>
+    <button onclick="go('subjects')" data-nav="subjects">Subjects</button>
+    <button onclick="go('modes')" data-nav="modes">Exam Modes</button>
+    <button onclick="go('dashboard')" data-nav="dashboard">Dashboard</button>
+    <button onclick="go('learn')" data-nav="learn">Study Guide</button>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    <button class="icon-btn nav-burger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="app">
+
+<!-- ============ HOME ============ -->
+<section class="view" id="view-home">
+  <div class="hero glass">
+    <div class="hero-badge">Educational Practice Simulation · Not the official SCFHS exam</div>
+    <h1>Saudi Dental Licensure Examination</h1>
+    <p class="hero-sub">SDLE Practice Simulation — practice exactly like a real licensing examination.</p>
+    <div class="hero-cta">
+      <button class="btn btn-primary btn-lg pulse" onclick="go('modes')">▶ Start Exam</button>
+      <button class="btn btn-ghost btn-lg" onclick="go('subjects')">Browse Subjects</button>
+    </div>
+    <div class="stats-grid" id="homeStats"></div>
+  </div>
+
+  <div class="cards-row">
+    <div class="card glass">
+      <h3>📈 Study Progress</h3>
+      <div id="homeProgress"></div>
+    </div>
+    <div class="card glass">
+      <h3>🕑 Recent Attempts</h3>
+      <div id="homeRecent"></div>
+    </div>
+    <div class="card glass">
+      <h3>🔥 Streak &amp; Daily Goal</h3>
+      <div id="homeStreak"></div>
+    </div>
+  </div>
+
+  <div class="cards-row">
+    <div class="card glass toc-card" onclick="go('learn','intro')">
+      <h3>1 · Introduction to the SDLE</h3><p>Purpose, structure, computer-based testing and study strategy.</p>
+    </div>
+    <div class="card glass toc-card" onclick="go('learn','why')">
+      <h3>2 · Why Practice Questions Matter</h3><p>Confidence, question styles, weak areas, time management.</p>
+    </div>
+    <div class="card glass toc-card" onclick="go('learn','tips')">
+      <h3>3 · Tips for Effective Practice</h3><p>Daily practice, explanations, mistakes, revision schedule.</p>
+    </div>
+    <div class="card glass toc-card" onclick="go('subjects')">
+      <h3>4 · Sample SDLE Practice Questions</h3><p>1,200+ recall questions from the Mar–June 2026 collection, organized by subject.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STUDY GUIDE ============ -->
+<section class="view" id="view-learn">
+  <h2 class="page-title">Study Guide</h2>
+  <div class="tabbar" role="tablist">
+    <button class="tab active" data-tab="intro" onclick="learnTab('intro')">Introduction</button>
+    <button class="tab" data-tab="why" onclick="learnTab('why')">Why It Matters</button>
+    <button class="tab" data-tab="tips" onclick="learnTab('tips')">Effective Practice</button>
+  </div>
+
+  <article class="card glass learn-pane" id="learn-intro">
+    <h3>Introduction to the SDLE — Saudi Dental Licensure Exam Questions</h3>
+    <p><strong>Purpose of the SDLE.</strong> The Saudi Dental Licensure Examination assesses whether a dentist has the core knowledge and clinical judgment required for safe, independent practice in Saudi Arabia. Passing it is a key step toward professional classification and registration.</p>
+    <p><strong>Exam structure.</strong> The exam is a multiple-choice test covering all major dental disciplines — restorative, endodontics, periodontics, prosthodontics, surgery, pathology, radiology, orthodontics, pediatric dentistry, pharmacology, infection control and ethics. Most items are single-best-answer questions, many built around clinical scenarios and images.</p>
+    <p><strong>Computer-based testing.</strong> The real exam is delivered on a computer at a testing center: one question per screen, a countdown timer, navigation buttons, flagging for review and a question palette. This platform reproduces that environment so nothing about the interface surprises you on exam day.</p>
+    <p><strong>Benefits of practicing.</strong> Practicing with recall-style questions trains pattern recognition, exposes the way examiners phrase distractors, and converts passive reading into active retrieval — the single most effective way to retain clinical knowledge.</p>
+    <p><strong>Study strategy.</strong> Alternate content review with question blocks. Do mixed-subject blocks under time pressure, then review every explanation — including questions you answered correctly. Track your per-subject performance on the dashboard and rebalance study time toward your weakest areas.</p>
+  </article>
+
+  <article class="card glass learn-pane hidden" id="learn-why">
+    <h3>Why Saudi Dental Licensure Exam Questions are Important</h3>
+    <p><strong>Improve confidence.</strong> Familiarity removes fear. Sitting hundreds of exam-style questions before the real day means the format, pacing and pressure all feel routine.</p>
+    <p><strong>Understand question styles.</strong> SDLE items favor short clinical vignettes with one best answer. Practicing teaches you to spot the discriminating clue in each stem and eliminate near-miss distractors.</p>
+    <p><strong>Identify weak areas.</strong> Your score report by subject shows exactly where marks are leaking — often not where you expect.</p>
+    <p><strong>Time management.</strong> With roughly a minute per question, hesitation is expensive. Timed blocks train the discipline of answer–flag–move on.</p>
+    <p><strong>Improve recall.</strong> Retrieval practice (testing yourself) produces stronger, longer-lasting memory than re-reading notes — this is one of the most replicated findings in learning science.</p>
+    <p><strong>Exam readiness.</strong> Completing full-length mocks builds the stamina a 3–4 hour examination demands, so fatigue doesn't erode your accuracy in the final hour.</p>
+  </article>
+
+  <article class="card glass learn-pane hidden" id="learn-tips">
+    <h3>Tips for Using SDLE Practice Questions Effectively</h3>
+    <p><strong>Daily practice.</strong> 30–50 questions a day beats a 500-question weekend binge. Set your daily goal on the dashboard and protect the streak.</p>
+    <p><strong>Review explanations.</strong> The learning happens after you answer. Read the explanation and reference notes for every question — right or wrong.</p>
+    <p><strong>Analyze mistakes.</strong> Ask why you missed it: knowledge gap, misread stem, or rushed guess? Each cause has a different fix. Use the Review Incorrect list to retry every missed question.</p>
+    <p><strong>Timed practice.</strong> Once accuracy stabilizes, switch to Timed Mode so pacing becomes automatic.</p>
+    <p><strong>Mixed subjects.</strong> Interleaving subjects in one block mirrors the real exam and strengthens discrimination between similar concepts.</p>
+    <p><strong>Revision schedule.</strong> Re-attempt bookmarked and incorrect questions after 2 days, then after a week — spaced repetition locks knowledge in.</p>
+    <p><strong>Progress tracking.</strong> Check the dashboard weekly. Rising subject scores tell you the plan is working; flat ones tell you where to dig deeper.</p>
+  </article>
+</section>
+
+<!-- ============ SUBJECTS ============ -->
+<section class="view" id="view-subjects">
+  <h2 class="page-title">Subjects</h2>
+  <p class="page-sub">Question counts come from the Mar–June 2026 recall collection. Tap a subject to practice it.</p>
+  <div class="subjects-grid" id="subjectsGrid"></div>
+</section>
+
+<!-- ============ EXAM MODES ============ -->
+<section class="view" id="view-modes">
+  <h2 class="page-title">Choose Exam Mode</h2>
+  <div class="modes-grid">
+    <div class="card glass mode-card" onclick="quickStart('practice')">
+      <div class="mode-icon">📖</div><h3>Practice Mode</h3>
+      <p>Instant feedback after every answer, with explanations. Includes recall-style questions.</p>
+      <span class="mode-tag">Untimed · All questions</span>
+    </div>
+    <div class="card glass mode-card" onclick="quickStart('timed')">
+      <div class="mode-icon">⏱️</div><h3>Timed Mode</h3>
+      <p>50 questions, 50 minutes. No feedback until the end — just like the real thing.</p>
+      <span class="mode-tag">50 Q · 50 min</span>
+    </div>
+    <div class="card glass mode-card" onclick="quickStart('mock')">
+      <div class="mode-icon">🎓</div><h3>Mock SDLE</h3>
+      <p>Full simulation drawn from the whole bank with a strict timer.</p>
+      <span class="mode-tag" id="mockTag">Full simulation</span>
+    </div>
+    <div class="card glass mode-card" onclick="openCustom()">
+      <div class="mode-icon">⚙️</div><h3>Custom Exam</h3>
+      <p>Choose subjects, difficulty, question count and time.</p>
+      <span class="mode-tag">Fully configurable</span>
+    </div>
+  </div>
+
+  <div class="card glass hidden" id="customPanel">
+    <h3>Custom Exam Builder</h3>
+    <div class="custom-grid">
+      <div>
+        <label class="lbl">Subjects</label>
+        <div class="chips" id="customSubjects"></div>
+      </div>
+      <div>
+        <label class="lbl">Difficulty</label>
+        <div class="chips" id="customDiff">
+          <button class="chip on" data-d="Easy">Easy</button>
+          <button class="chip on" data-d="Medium">Medium</button>
+          <button class="chip on" data-d="Hard">Hard</button>
+        </div>
+        <label class="lbl">Question count: <span id="countVal">30</span></label>
+        <input type="range" id="customCount" min="5" max="300" step="5" value="30" oninput="document.getElementById('countVal').textContent=this.value">
+        <label class="lbl">Time (minutes): <span id="timeVal">30</span></label>
+        <input type="range" id="customTime" min="0" max="240" step="5" value="30" oninput="document.getElementById('timeVal').textContent=this.value==0?'No limit':this.value">
+        <label class="lbl"><input type="checkbox" id="customFeedback"> Instant feedback (practice style)</label>
+        <label class="lbl"><input type="checkbox" id="customRecall"> Include recall questions (unscored)</label>
+      </div>
+    </div>
+    <button class="btn btn-primary btn-lg" onclick="startCustom()">Start Custom Exam</button>
+  </div>
+</section>
+
+<!-- ============ EXAM ============ -->
+<section class="view" id="view-exam">
+  <div class="exam-topbar glass" id="examTopbar">
+    <div class="exam-meta">
+      <span class="exam-qnum" id="exQnum">Q 1/50</span>
+      <span class="badge" id="exSubject">Subject</span>
+      <span class="badge badge-diff" id="exDiff">Medium</span>
+    </div>
+    <div class="exam-timer" id="exTimerWrap">
+      <svg viewBox="0 0 40 40" class="timer-ring" aria-hidden="true">
+        <circle cx="20" cy="20" r="17" class="ring-bg"/>
+        <circle cx="20" cy="20" r="17" class="ring-fg" id="ringFg"/>
+      </svg>
+      <span id="exTimer">00:00</span>
+      <button class="icon-btn" id="pauseBtn" onclick="togglePause()" title="Pause / Resume">⏸</button>
+      <button class="icon-btn" onclick="toggleFullscreen()" title="Fullscreen">⛶</button>
+    </div>
+    <div class="exam-progressbar"><div id="exProgress"></div></div>
+  </div>
+
+  <div class="exam-body">
+    <div class="exam-main">
+      <div class="card glass question-card" id="qCard">
+        <div class="q-tools">
+          <button class="icon-btn" id="bookmarkBtn" onclick="toggleBookmark()" title="Bookmark">☆</button>
+          <button class="icon-btn" id="flagBtn" onclick="toggleFlag()" title="Flag for review">🚩</button>
+          <button class="icon-btn" onclick="openNote()" title="My note">📝</button>
+        </div>
+        <div class="q-text" id="qText"></div>
+        <div class="q-images" id="qImages"></div>
+        <div class="q-options" id="qOptions" role="radiogroup"></div>
+        <div class="q-feedback hidden" id="qFeedback"></div>
+        <div class="q-actions">
+          <button class="btn btn-ghost" onclick="prevQ()" id="btnPrev">‹ Previous</button>
+          <button class="btn btn-primary" onclick="submitOrNext()" id="btnSubmit">Submit Answer</button>
+          <button class="btn btn-ghost" onclick="nextQ()" id="btnNext">Next ›</button>
+        </div>
+      </div>
+      <button class="btn btn-danger finish-btn" onclick="confirmFinish()">Finish Exam</button>
+    </div>
+    <aside class="exam-side">
+      <div class="card glass palette-card">
+        <h4>Question Palette</h4>
+        <div class="palette" id="palette"></div>
+        <div class="palette-legend">
+          <span><i class="pl pl-current"></i>Current</span>
+          <span><i class="pl pl-answered"></i>Answered</span>
+          <span><i class="pl pl-flagged"></i>Flagged</span>
+          <span><i class="pl"></i>Unseen</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+<section class="view" id="view-results">
+  <h2 class="page-title">Exam Results</h2>
+  <div class="cards-row">
+    <div class="card glass result-hero">
+      <div class="score-ring-wrap">
+        <svg viewBox="0 0 120 120" class="score-ring">
+          <circle cx="60" cy="60" r="52" class="ring-bg"/>
+          <circle cx="60" cy="60" r="52" class="ring-fg" id="scoreRing"/>
+        </svg>
+        <div class="score-center"><span id="resPercent">0%</span><small id="resGrade">—</small></div>
+      </div>
+      <div class="pass-banner" id="passBanner"></div>
+      <div class="res-stats" id="resStats"></div>
+    </div>
+    <div class="card glass"><h3>Score Breakdown</h3><canvas id="pieChart" width="360" height="240"></canvas></div>
+    <div class="card glass"><h3>Performance by Subject</h3><canvas id="barChart" width="420" height="260"></canvas></div>
+    <div class="card glass"><h3>Subject Radar</h3><canvas id="radarChart" width="360" height="300"></canvas></div>
+  </div>
+  <div class="cards-row">
+    <div class="card glass"><h3>📚 Study Recommendations</h3><div id="resRecs"></div></div>
+    <div class="card glass"><h3>🔁 Review</h3>
+      <p>Go through what you missed while it's fresh.</p>
+      <button class="btn btn-primary" onclick="reviewIncorrect()">Review Incorrect Questions</button>
+      <button class="btn btn-ghost" onclick="openCertificate()" id="certBtn">🏆 Certificate</button>
+      <button class="btn btn-ghost" onclick="go('modes')">New Exam</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DASHBOARD ============ -->
+<section class="view" id="view-dashboard">
+  <h2 class="page-title">Performance Dashboard</h2>
+  <div class="cards-row">
+    <div class="card glass"><h3>🔥 Streak</h3><div id="dashStreak"></div></div>
+    <div class="card glass"><h3>🎯 Daily Goal</h3><div id="dashGoal"></div></div>
+    <div class="card glass"><h3>🏅 Achievements</h3><div id="dashAch" class="ach-grid"></div></div>
+  </div>
+  <div class="cards-row">
+    <div class="card glass"><h3>Subject Mastery</h3><div id="dashSubjects"></div></div>
+    <div class="card glass"><h3>Attempt History</h3><div id="dashHistory"></div></div>
+  </div>
+  <div class="cards-row">
+    <div class="card glass"><h3>⭐ Bookmarked Questions <span class="badge" id="bmCount"></span></h3>
+      <button class="btn btn-primary" onclick="startBookmarked()">Practice Bookmarked</button></div>
+    <div class="card glass"><h3>❌ Incorrect Bank <span class="badge" id="wrongCount"></span></h3>
+      <button class="btn btn-primary" onclick="startWrongBank()">Retry All Incorrect</button></div>
+    <div class="card glass"><h3>🗓️ Study Planner</h3><div id="dashPlanner"></div></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p><strong>SDLE Practice Simulation</strong> is an independent educational practice platform. It is <u>not</u> the official SCFHS examination and is not affiliated with, or endorsed by, the Saudi Commission for Health Specialties. Question content is community recall material (Mar–June 2026) and answers may contain errors — always verify against references.</p>
+</footer>
+
+<!-- Note modal -->
+<div class="modal hidden" id="noteModal">
+  <div class="modal-box glass">
+    <h3>My Note</h3>
+    <textarea id="noteText" rows="5" placeholder="Write a note for this question…"></textarea>
+    <div class="q-actions">
+      <button class="btn btn-primary" onclick="saveNote()">Save</button>
+      <button class="btn btn-ghost" onclick="closeModal('noteModal')">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Certificate modal -->
+<div class="modal hidden" id="certModal">
+  <div class="modal-box glass cert" id="certBody"></div>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
